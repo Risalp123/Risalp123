@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**Risalp123/Risalp123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **[`geek drop`](www.youtube.com/@geekdropofc.)**, a Certified Ethical Hacker, Bug Hunter, and Security Researcher. With expertise in vulnerability assessment and ethical hacking, I create content on cecurity, bug bounties, and hacking tips. My goal is to educate, inspire, and contribute to a safer digital world.
 
-Here are some ideas to get you started:
+<a href="https://www.linkedin.com/in/muh-risal-abb109419?utm_source=share_via&utm_content=profile&utm_medium=member_android "><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<details>
+  <summary>More about me</summary>
+
+- **Name**: risal
+- **From**: India
+- **Security Researcher** | **ethical hecker** | **studunt at cybersecurity**
+  
+
